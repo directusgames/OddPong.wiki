@@ -5,7 +5,8 @@ Welcome to the OddPong wiki!
 * Some sounds keep playing when the game is paused (e.g. black hole and gravity sound).
 
 # Ideas for expansion
-* Leaderboards
+* Player names.
+* Leaderboards.
 * Up/down gravity, aka slime volleyball mode.
 * Each time a ball is hit, it speeds up.
 * More fancy graphics.
