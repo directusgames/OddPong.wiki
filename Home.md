@@ -1,9 +1,10 @@
 Welcome to the OddPong wiki!
 
 # Known issues
-* Pausing the game in between rounds will result in the game continuing in the background.
+* Sometimes when the ball gets behind the paddle and hits the paddle it can spaz out a bit.
 
 # Ideas for expansion
 * Leaderboards
 * Up/down gravity, aka slime volleyball mode.
 * Each time a ball is hit, it speeds up.
+* More fancy graphics.
