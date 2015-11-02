@@ -7,7 +7,7 @@ Welcome to the OddPong wiki!
 * Black Hole: Still potential for a ball to enter a black hole and be swallowed completely if it's about to disappear.
 
 # Potential issues
-* Ball can become quite fast either when gravity kicks in and its on the opposite side, or when the ball gets 'squished' against the top or bottom barriers. Kind of like if you're squeezing a wet bar of soap in your hand and then it shoots out :)
+* Ball can become quite fast either when gravity kicks in and its on the opposite side, or when the ball gets 'squished' against the top or bottom barriers. Kind of like if you're squeezing a wet bar of soap in your hand and then it shoots out - maybe we just need to clamp the ball from going over a max speed.
 
 # Ideas for expansion
 * Player names.
