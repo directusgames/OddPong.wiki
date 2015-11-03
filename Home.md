@@ -1,7 +1,7 @@
 Welcome to the OddPong wiki!
 
 # Known issues
-* Sometimes when the ball gets behind the paddle and hits the paddle it can spaz out a bit.
+* [Resolved - Though requires more testing] Sometimes when the ball gets behind the paddle and hits the paddle it can spaz out a bit.
 * Some sounds keep playing when the game is paused (e.g. black hole and gravity sound).
 * Black Hole: Should be reset when round resets. If it is still present during round change there is potential for ball to spawn inside the black hole. 
 * Black Hole: Still potential for a ball to enter a black hole and be swallowed completely if it's about to disappear.
